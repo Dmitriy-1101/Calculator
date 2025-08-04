@@ -8,7 +8,9 @@ def div(a,b):
     if b==0:
         print('На ноль делить нельзя')
     else:
-        return a/b
+        return a / b
+def pov(a,b):
+    return a**b
 def main():
     while input('Для продолжения нажмите enter, для выхода q')!= 'q':
         a=int(input('Введите первое число '))
@@ -22,6 +24,8 @@ def main():
         mul(a,b)
     elif c=='/':
         div(a,b)
+    elif c=='**':
+        pov(a,b)
     else:
         print('Попробуйте еще раз')
 
